@@ -309,7 +309,7 @@ export default function LandingPage() {
       <ContactSplitForm
       useInvertedBackground={false}
       title="Visit Us or Get in Touch"
-      description="We look forward to welcoming you to Terracotta Eatery. Whether it's a reservation, an inquiry, or just a quick question, feel free to reach out!"
+      description="This form is primarily for table reservations. For general inquiries, please fill in your name, email, and message. For bookings, ensure you include your preferred date, time, and number of guests."
       inputs={[
         {
           name: "name",          type: "text",          placeholder: "Your Name",          required: true,
