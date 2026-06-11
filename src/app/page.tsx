@@ -95,19 +95,19 @@ export default function LandingPage() {
       avatarText="Join our growing family of happy diners!"
       marqueeItems={[
         {
-          type: "text-icon",          text: "Fresh Ingredients",          icon: Leaf,
+          type: "text-icon",          text: "Fresh Ingredients",          icon: Leaf
         },
         {
-          type: "text-icon",          text: "Daily Specials",          icon: Utensils,
+          type: "text-icon",          text: "Daily Specials",          icon: Utensils
         },
         {
-          type: "text-icon",          text: "Online Ordering",          icon: Package,
+          type: "text-icon",          text: "Online Ordering",          icon: Package
         },
         {
-          type: "text-icon",          text: "Friendly Service",          icon: Smile,
+          type: "text-icon",          text: "Friendly Service",          icon: Smile
         },
         {
-          type: "text-icon",          text: "Family Friendly",          icon: Users,
+          type: "text-icon",          text: "Family Friendly",          icon: Users
         },
       ]}
     />
@@ -363,12 +363,7 @@ export default function LandingPage() {
           ],
         },
         {
-          title: "Legal",          items: [
-            {
-              label: "Privacy Policy",              href: "#"},
-            {
-              label: "Terms of Service",              href: "#"},
-          ],
+          title: "Legal",          items: []
         },
       ]}
       logoSrc="http://img.b2bpic.net/free-photo/burger-disposal-cup-sauce-bottle-french-fries-food-parcel-white-background_23-2147904845.jpg"
