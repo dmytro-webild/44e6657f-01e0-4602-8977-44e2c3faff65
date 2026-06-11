@@ -104,7 +104,7 @@ export default function LandingPage() {
           href: "#",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/top-view-chicken-lamb-potato-kebab-served-with-sour-sauce_140725-8894.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/top-view-chicken-lamb-potato-kebab-served-with-sour-sauce_140725-8894.jpg?_wi=1"
       imageAlt="Delicious food spread on a restaurant table"
       mediaAnimation="slide-up"
       avatars={[
@@ -180,7 +180,7 @@ export default function LandingPage() {
           description: "More than just a restaurant, we're a place for friends and family to connect and share.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/chef-cooking-salad-with-mushrooms_23-2148471925.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/chef-cooking-salad-with-mushrooms_23-2148471925.jpg?_wi=1"
       imageAlt="Chef preparing a dish in a modern kitchen"
       mediaAnimation="slide-up"
     />
@@ -312,7 +312,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-chicken-lamb-potato-kebab-served-with-sour-sauce_140725-8894.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-chicken-lamb-potato-kebab-served-with-sour-sauce_140725-8894.jpg?_wi=2",
           imageAlt: "slow-cooked BBQ ribs plate",
         },
         {
@@ -337,7 +337,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/chef-cooking-salad-with-mushrooms_23-2148471925.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/chef-cooking-salad-with-mushrooms_23-2148471925.jpg?_wi=2",
           imageAlt: "slow-cooked BBQ ribs plate",
         },
       ]}
